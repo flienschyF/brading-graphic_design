@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Monstex logo guidelines</title>
-<meta name="claude:search" content="Pedoman logo Monstex yang beranimasi: logo muncul dengan sapuan cahaya merah, tentang brand, visi misi, produk, area aman, ukuran minimum, merchandise, palet merah-hitam, tipografi, variasi latar dan larangan. Brand book gelap sinematik bergaya perusahaan teknologi dengan garis miring merah yang bergerak.">
+<meta name="claude:search" content="Pedoman brand Monstex yang beranimasi dengan palet merah-hitam: strategi, riset kompetitor, dua arah art direction, proses, konstruksi vektor dan sistem logo, warna termasuk spesifikasi cetak CMYK, tipografi dan kombinasi terlarang, graphic language, penerapan di stationery, kemasan, signage, feed sosial dan merchandise, dokumentasi, AI disclosure, serta checklist quality control. Mirip brand book atau style guide.">
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--red:#c0001e;--deep:#7a0010;--blk:#050505;--wh:#ececec;--mute:#8d8d8d;--line:#1f1f1f;--bg:#050505;--ink:#ececec;--soft:#bdbdbd;--hi:#fff;--c1:#141414;--c2:#0a0a0a;--panel:#0c0c0c;--nav:rgba(5,5,5,.8);--glow:.45;color-scheme:dark}
@@ -194,6 +194,33 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 .dl{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font:13px Inter;text-decoration:none;cursor:pointer;transition:.25s}
 .dl:hover{border-color:var(--red);color:var(--red)}.dl.ok{background:var(--red);border-color:var(--red);color:#fff}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}}
+
+.blank{border:2px dashed var(--line);border-radius:12px;min-height:160px;display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center;padding:16px}
+.opt{border-radius:14px;padding:28px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.opt h3{font:22px Michroma;margin:0 0 8px}.opt p{color:inherit;opacity:.85}
+.pick{position:absolute;top:16px;right:16px;font:12px Inter;background:var(--red);color:#fff;padding:4px 12px;border-radius:20px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));counter-reset:s}
+.steps>div{counter-increment:s}.steps>div::before{content:"Tahap " counter(s);font:12px Michroma;color:var(--red);display:block;margin-bottom:8px}
+.box{width:100%;aspect-ratio:1;position:relative;perspective:800px;display:grid;place-items:center}
+.box .f{width:62%;aspect-ratio:.8;background:linear-gradient(160deg,#141414,#050505 60%,#3a0008);border-radius:6px;box-shadow:24px 30px 40px rgba(0,0,0,.5);transform:rotateY(-18deg) rotateX(6deg);display:grid;place-items:center;position:relative;overflow:hidden}
+.box .f::after{content:"";position:absolute;inset:auto 0 0 0;height:28%;background:repeating-linear-gradient(-38deg,transparent 0 10px,#c0001e 10px 12px)}
+.box .f img{width:70%}
+.sign{background:linear-gradient(#3b3b3e,#1c1c1f);aspect-ratio:1;display:grid;place-items:center;border-radius:14px}
+.sign div{width:78%;padding:22px;background:#050505;border-radius:4px;box-shadow:0 0 40px rgba(192,0,30,.55),inset 0 0 0 2px #c0001e}
+.sign img{width:100%}
+.feed{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.post{aspect-ratio:1;border-radius:6px;position:relative;overflow:hidden;color:#fff;padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font:clamp(9px,1.2vw,12px)/1.2 Michroma}
+.post img{position:absolute;top:10px;left:10px;width:34%}
+.tbad{font-size:22px;line-height:1.2;color:var(--hi);min-height:110px;display:grid;place-items:center;text-align:center;padding:10px}
+.qc li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);list-style:none}.qc{padding:0;margin:0}
+.qc input{width:20px;height:20px;accent-color:var(--red);flex:none;margin-top:3px}
+@media print{@page{size:A4 landscape;margin:12mm 14mm}html{font-size:14px}nav,.mode,.scroll-cue,.streaks,.hero::before,.hero::after{display:none!important}.rv{opacity:1!important;transform:none!important}*{animation:none!important;transition:none!important}.logo img{clip-path:none!important}.tag{opacity:1!important}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hero{min-height:auto;height:180mm;break-after:page}section{padding:18px 0;border-top:0;break-before:auto}#isi,#tentang,#strategi,#konsep,#warna,#tipo,#grafis,#merch,#dokumentasi{break-before:page}
+h2,h3,.n{break-after:avoid}h2{font-size:28px}.lead{font-size:20px}
+.c,.opt,tr,figure,.g,.two,.g4,.proc>div,table,.cons,.cs,.anat,.sizes,.scene,.phones,.photo,.app,.gridv,.feed,.box,.ratio,.grad,.qc,.toc,.st,.blank,.steps{break-inside:avoid}
+.scene{height:120mm}.phones{padding:14px}.ph{flex-basis:170px}.pf{aspect-ratio:4/3}.st{min-height:120px;padding:20px}.c{padding:16px}.g{gap:12px}.sw div:first-child{height:90px}.gl{height:120px}.cs{padding:30px}.opt{min-height:180px}}
+.cons{background:#7f1d1f;border-radius:14px;padding:clamp(16px,4vw,48px)}.cons svg{width:100%;display:block}.cons path{fill:none;stroke:#f3d3c4;stroke-width:5}.cons rect{fill:#f3d3c4}
+.proc{display:grid;gap:36px}.proc p{font-size:14px;margin-top:10px}.g4{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}.g4 figure{margin:0}.g4 figcaption{font-size:13px;color:var(--mute);margin-top:8px}.sk,.alt,.altf{width:100%;aspect-ratio:4/3;display:block;border-radius:10px;border:1px solid var(--line)}.sk{background:#f4f1ea}.sk path{fill:none;stroke:#2a2a2a;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}.sk .gd{stroke:#cfc8b8;stroke-width:.6;stroke-dasharray:2 3}.sk .ld{stroke:#c0001e}.alt{background:#050505}.alt path{fill:#c0001e}.altf{background:#050505;display:grid;place-items:center}.altf img{width:70%}.tiny figure{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#050505;padding:14px;border-radius:10px}.tiny .alt{aspect-ratio:4/3;border:0;border-radius:0}.tiny figcaption{width:100%;color:#aaa}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.logo img{clip-path:none}.tag,.rv{opacity:1;transform:none}}
 </style></head><body>
 
@@ -210,7 +237,7 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 
 
 <section id="isi"><div class="w rv"><span class="n">00</span><h2>Daftar isi</h2>
-<div class="toc"><a href="#tentang"><b>01</b><span>Introduction</span><small>Tentang, visi &amp; misi, produk</small></a><a href="#strategi"><b>02</b><span>Brand strategy</span><small>Brief, persona, personality</small></a><a href="#konsep"><b>03</b><span>Logo system</span><small>Konsep, lockup, anatomi, aturan</small></a><a href="#warna"><b>04</b><span>Color system</span><small>Palet, peran, kontras</small></a><a href="#tipo"><b>05</b><span>Typography</span><small>Font &amp; skala</small></a><a href="#grafis"><b>06</b><span>Graphic language</span><small>Pattern, foto, voice, grid</small></a><a href="#merch"><b>07</b><span>Applications</span><small>Stationery, sosial, merchandise</small></a><a href="#dokumentasi"><b>08</b><span>Documentation</span><small>File aset &amp; AI disclosure</small></a></div></div></section>
+<div class="toc"><a href="#tentang"><b>01</b><span>Introduction</span><small>Tentang, visi &amp; misi, produk</small></a><a href="#strategi"><b>02</b><span>Brand strategy</span><small>Brief, persona, riset, art direction</small></a><a href="#konsep"><b>03</b><span>Logo system</span><small>Konsep, lockup, anatomi, aturan</small></a><a href="#warna"><b>04</b><span>Color system</span><small>Palet, peran, kontras</small></a><a href="#tipo"><b>05</b><span>Typography</span><small>Font &amp; skala</small></a><a href="#grafis"><b>06</b><span>Graphic language</span><small>Pattern, foto, voice, grid</small></a><a href="#merch"><b>07</b><span>Applications</span><small>Stationery, sosial, merchandise</small></a><a href="#dokumentasi"><b>08</b><span>Documentation</span><small>File aset &amp; AI disclosure</small></a></div></div></section>
 <section id="tentang"><div class="w rv">
 <span class="n">01</span><h2>Tentang Monstex</h2>
 <div class="two">
@@ -260,6 +287,29 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <tr><td data-l="Sifat"><b>Bold</b></td><td data-l="Visual">Kontras tinggi, aksen X merah</td><td data-l="Verbal">Percaya diri, tidak sombong</td></tr>
 </tbody></table><p class="note">Contoh; ganti dengan hasil riset dan keputusan Anda.</p>
 </div></section>
+<section id="riset"><div class="w rv">
+<span class="n">03 · A</span><h2>Riset &amp; kompetitor</h2>
+<p>Sebelum mendesain, petakan bagaimana brand teknologi lain terlihat. Tujuannya mencari celah visual yang bisa dimiliki Monstex.</p>
+<table class="stack"><thead><tr><th>Brand</th><th>Warna dominan</th><th>Gaya logo</th><th>Kesan</th><th>Celah untuk Monstex</th></tr></thead><tbody>
+<tr><td data-l="Brand">Kompetitor 1:</td><td data-l="Warna"></td><td data-l="Logo"></td><td data-l="Kesan"></td><td data-l="Celah"></td></tr>
+<tr><td data-l="Brand">Kompetitor 2:</td><td data-l="Warna"></td><td data-l="Logo"></td><td data-l="Kesan"></td><td data-l="Celah"></td></tr>
+<tr><td data-l="Brand">Kompetitor 3:</td><td data-l="Warna"></td><td data-l="Logo"></td><td data-l="Kesan"></td><td data-l="Celah"></td></tr>
+</tbody></table>
+<div class="g" style="margin-top:28px">
+<div class="c"><h3>Temuan</h3><p>Isi dari riset Anda: pola warna dan bentuk yang paling sering dipakai pesaing.</p></div>
+<div class="c"><h3>Peluang</h3><p>Isi dari riset Anda: posisi visual yang belum diambil siapa pun.</p></div>
+<div class="c"><h3>Sumber</h3><p>Cantumkan link situs resmi, laporan, atau survei yang Anda pakai.</p></div>
+</div>
+<p class="note">Kerangka kosong: isi dengan riset Anda sendiri, jangan dikarang.</p>
+</div></section>
+
+<section id="arah"><div class="w rv">
+<span class="n">03 · B</span><h2>Art direction: 2 opsi, 1 pilihan</h2>
+<div class="g">
+<div class="opt" style="background:linear-gradient(160deg,#e9eef5,#c9d3e0);color:#0b1a2e"><h3>A / Clean corporate</h3><p>Biru navy, sans-serif tipis, banyak putih. Terasa aman dan tepercaya.</p><p><b>Ditolak:</b> sama dengan kebanyakan brand cloud dan bank, sulit dibedakan.</p></div>
+<div class="opt" style="background:radial-gradient(circle at 0 0,#c0001e,#050505 60%);color:#fff"><span class="pick">Dipilih</span><h3>B / Monster power</h3><p>Hitam pekat, merah menyala, huruf lebar, sudut tajam. Terasa cepat dan berani.</p><p><b>Alasan:</b> menonjol di pasar yang didominasi biru dan sesuai sifat powerful, fast, bold.</p></div>
+</div>
+</div></section>
 <section id="produk" class="prod"><div class="w rv">
 <span class="n">04</span><h2>Produk &amp; layanan</h2>
 <p>Setiap produk memakai simbol M sebagai ikon induk dan nama berawalan "Monstex". Ikon produk selalu memakai gradasi Monstex Red ke Deep Crimson.</p>
@@ -280,6 +330,17 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <div><p><b style="color:var(--hi)">Dua bilah naik.</b> Simbol M dibentuk dari bilah miring yang naik dari kiri bawah ke kanan atas, seperti grafik pertumbuhan dan gerak maju.</p>
 <p><b style="color:var(--hi)">Patahan di tengah.</b> Celah di antara bilah melambangkan lompatan, dari ide ke skala.</p>
 <p><b style="color:var(--hi)">X menembus garis.</b> Huruf X merah sengaja melewati garis dasar wordmark: energi yang tidak bisa ditahan.</p></div></div>
+<h3 style="margin:48px 0 14px">Proses perancangan</h3>
+<div class="proc">
+<div><span class="n">Tahap 1 · Eksplorasi bentuk</span><div class="g4"><figure><svg viewBox="0 0 120 90" class="sk"><path class="gd" d="M0 15H120M0 45H120M0 75H120M20 0V90M60 0V90M100 0V90"/><path class="ld" d="M30 20L22 8M90 20L98 8"/><path d="M15 75L30 20L45 50L60 20L75 50L90 20L105 75"/></svg><figcaption>Tanduk monster</figcaption></figure><figure><svg viewBox="0 0 120 90" class="sk"><path class="gd" d="M0 15H120M0 45H120M0 75H120M20 0V90M60 0V90M100 0V90"/><path d="M20 75L45 15M45 75L70 15M70 75L95 15"/></svg><figcaption>Cakar tiga garis</figcaption></figure><figure><svg viewBox="0 0 120 90" class="sk"><path class="gd" d="M0 15H120M0 45H120M0 75H120M20 0V90M60 0V90M100 0V90"/><path d="M18 75V18H42L60 45L78 18H102V75H82V45L60 70L38 45V75Z"/></svg><figcaption>M blok tegak</figcaption></figure><figure><svg viewBox="0 0 120 90" class="sk"><path class="gd" d="M0 15H120M0 45H120M0 75H120M20 0V90M60 0V90M100 0V90"/><path d="M10 75L40 22H58L48 45L78 22H108L80 75H62L74 52L44 75Z"/></svg><figcaption>Bilah miring</figcaption></figure></div>
+<p>Empat arah dari kata kunci <i>monster</i>, <i>tech</i>, dan <i>cepat</i>, digambar di atas grid 3 × 3.</p></div>
+<div><span class="n">Tahap 2 · Alternatif digital</span><div class="g4"><figure><svg viewBox="0 0 120 90" class="alt"><path d="M12 78L28 18L48 52L60 30L72 52L92 18L108 78H90L82 48L60 82L38 48L30 78Z"/></svg><figcaption><b>Alt 1 · Tanduk</b><br>Terlalu mirip logo game dan energy drink.</figcaption></figure><figure><svg viewBox="0 0 120 90" class="alt"><path d="M16 78V16H42L60 44L78 16H104V78H82V48L60 74L38 48V78Z"/></svg><figcaption><b>Alt 2 · Blok</b><br>Kokoh tapi statis, tidak terasa cepat.</figcaption></figure><figure><svg viewBox="0 0 120 90" class="alt"><path d="M14 78L42 14H58L30 78ZM46 78L74 14H90L62 78ZM78 78L98 32L106 46L96 78Z"/></svg><figcaption><b>Alt 3 · Cakar</b><br>Agresif, kehilangan bentuk huruf M.</figcaption></figure><figure><div class="altf"><img src="mark-d.png" alt=""></div><figcaption><b>Final · Bilah miring</b><br>Paling cepat dikenali dan cocok dengan arah "Monster power".</figcaption></figure></div></div>
+<div><span class="n">Tahap 3 · Uji ukuran kecil</span><div class="g4 tiny"><figure><svg viewBox="0 0 120 90" class="alt" style="width:16px"><path d="M12 78L28 18L48 52L60 30L72 52L92 18L108 78H90L82 48L60 82L38 48L30 78Z"/></svg><svg viewBox="0 0 120 90" class="alt" style="width:16px"><path d="M14 78L42 14H58L30 78ZM46 78L74 14H90L62 78ZM78 78L98 32L106 46L96 78Z"/></svg><img src="mark-d.png" alt="" style="width:16px"><figcaption>16 px</figcaption></figure><figure><svg viewBox="0 0 120 90" class="alt" style="width:24px"><path d="M12 78L28 18L48 52L60 30L72 52L92 18L108 78H90L82 48L60 82L38 48L30 78Z"/></svg><svg viewBox="0 0 120 90" class="alt" style="width:24px"><path d="M14 78L42 14H58L30 78ZM46 78L74 14H90L62 78ZM78 78L98 32L106 46L96 78Z"/></svg><img src="mark-d.png" alt="" style="width:24px"><figcaption>24 px</figcaption></figure><figure><svg viewBox="0 0 120 90" class="alt" style="width:32px"><path d="M12 78L28 18L48 52L60 30L72 52L92 18L108 78H90L82 48L60 82L38 48L30 78Z"/></svg><svg viewBox="0 0 120 90" class="alt" style="width:32px"><path d="M14 78L42 14H58L30 78ZM46 78L74 14H90L62 78ZM78 78L98 32L106 46L96 78Z"/></svg><img src="mark-d.png" alt="" style="width:32px"><figcaption>32 px</figcaption></figure><figure><svg viewBox="0 0 120 90" class="alt" style="width:48px"><path d="M12 78L28 18L48 52L60 30L72 52L92 18L108 78H90L82 48L60 82L38 48L30 78Z"/></svg><svg viewBox="0 0 120 90" class="alt" style="width:48px"><path d="M14 78L42 14H58L30 78ZM46 78L74 14H90L62 78ZM78 78L98 32L106 46L96 78Z"/></svg><img src="mark-d.png" alt="" style="width:48px"><figcaption>48 px</figcaption></figure></div>
+<p>Urutan di tiap ukuran: Alt 1, Alt 3, final. Di 16 px detail tanduk dan cakar menyatu, sedangkan dua bilah final tetap terbaca.</p></div>
+<div><span class="n">Tahap 4 · Final</span><div class="st" style="background:#050505;min-height:160px"><img src="lockup-d.png" alt="" style="width:min(100%,420px)"></div>
+<p>Bilah miring dipadukan dengan wordmark lebar dan aksen X merah.</p></div>
+</div>
+<p class="note">Eksplorasi dan alternatif di atas digambar ulang secara digital dengan bantuan AI (Claude) untuk mendokumentasikan arah pemikiran; tercatat di AI disclosure. Kalau Anda punya sketsa tangan asli, tambahkan fotonya di Tahap 1.</p>
 <h3 style="margin:40px 0 14px">Lockup</h3>
 <div class="g">
 <div><div class="st" style="background:#050505;"><img src="lockup-d.png" alt="" class=""></div><p style="margin-top:10px;font-size:14px"><b>Primary</b> · horizontal, versi utama</p></div>
@@ -297,7 +358,11 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <div class="c"><h3>Simbol M</h3><p>Dua bilah miring yang naik seperti grafik pertumbuhan: gerak maju dan lompatan teknologi. Dipakai sendiri sebagai ikon aplikasi, favicon, dan avatar.</p></div>
 <div class="c"><h3>Wordmark</h3><p>MONSTEX dalam huruf kapital geometris lebar. Putih di latar gelap, hitam di latar terang. Tidak boleh diketik ulang dengan font lain.</p></div>
 <div class="c"><h3>Aksen X</h3><p>X merah yang menembus garis dasar: titik energi dalam logo. Selalu Monstex Red, kecuali pada versi satu warna.</p></div>
-</div></div></section>
+</div>
+<h3 style="margin:48px 0 14px">Konstruksi vektor</h3>
+<div class="cons"><svg id="cons" viewBox="-60 -60 5540 820" role="img" aria-label="Kerangka vektor logo Monstex dengan titik jangkar"><path d="M620,96l244,0l5,3l42,42l4,6l6,4l46,46l4,6l6,4l42,42l6,10l32,32l11,7l15,15l6,10l8,7l2,1l6,0l13-7l5-4l9-6l9-9l17-9l5-4l9-6l11-7l18-12l10-7l9-6l11-7l18-12l10-7l9-6l11-7l18-12l11-6l11-9l9-6l11-7l10-7l10-8l15-8l5-4l9-6l16-9l11-9l9-6l11-7l8-5l11-6l3-3l3-1l156,0l7,3l177,1l4,4l-1,7l-2,4l-1,14l-7,14l0,6l2,4l0,6l-2,4l-1,10l-3,6l-1,14l-3,6l-1,10l-3,6l-1,10l-3,6l-1,10l-3,6l-1,10l-3,6l-2,8l-2,4l-1,10l-3,6l-2,8l-2,4l-1,14l-3,6l-1,10l-3,6l-2,8l-2,4l-2,8l-2,4l-1,14l-3,6l-2,8l-2,4l-1,14l-3,6l-2,8l-2,4l-1,14l-3,6l-2,8l-2,4l-1,10l-3,6l-2,8l-2,4l-1,14l-3,6l-2,8l-2,4l-1,10l-3,6l-1,10l-3,6l-1,14l-3,6l-2,8l-2,4l-2,8l-2,4l-2,8l-5,9l-3,3l-3,1l-280,0l-5-3l-3-4l0-6l3-6l2-8l2-4l1-10l3-6l2-8l2-4l1-10l3-6l2-8l2-4l1-10l3-6l2-8l2-4l1-14l3-6l2-8l2-4l1-14l7-14l1-10l3-6l2-8l2-4l1-14l7-14l1-10l3-6l2-8l2-4l1-10l3-6l2-8l0-5l-1-1l-7,1l-13,7l-11,9l-9,6l-11,7l-8,7l-9,6l-16,9l-11,9l-9,6l-11,7l-8,5l-9,5l-11,9l-9,6l-11,7l-8,7l-9,6l-11,7l-18,12l-10,7l-9,6l-11,7l-8,7l-9,6l-11,7l-10,7l-10,8l-9,6l-11,7l-18,12l-9,7l-5,4l-9,6l-11,7l-18,12l-9,7l-5,4l-15,8l-5,4l-15,8l-3,3l-6,0l-24-24l-6-10L837,427l-6-10l-96-96l-4-3l-6,0l-12,11l-14,14l-10,6l-30,30l-10,6l-38,38l-10,6l-46,46l-10,6l-46,46l-10,6l-58,58l-10,6l-18,18l-3,1L56,616l-3-2l0-5l6-8l4-6l8-7l9-6l29-29l10-6l58-58l10-6l42-42l10-6l38-38l10-6l78-78l3-1l348-1l2-1l0-5l-5-4l-8-4l-289-1l-4-4l1-7l16-16l10-6l18-18l6-4l4-5l5-5l5-4l9-7l19-19l6-4l4-5l5-5l5-4l9-7l23-23l10-6l7-8l4-6l11-8l28-28Zm1152,40l-3,2l1,5l2,1l8,0l3-2l-1-5l-2-1Z"/><path d="M5345,185l6,0l7,7l-1,5l-10,7l-8,7l-12,12l-10,6l-34,34l-10,6l-18,18l-10,6l-38,38l-10,6l-8,7l-9,6l-15,15l-4,6l0,6l7,9l25,25l11,7l29,29l11,7l21,21l11,7l9,9l11,7l34,34l-1,5l-5,3l-128,0l-5-3l-20-20l-11-7l-25-25l-11-7l-33-33l-6-4l-6,0l-11,6l-10,9l-31,31l-10,6l-26,26l-10,6l-50,50l-3,1l-33,1l-7,3l-84,0l-5-3l-2-2l0-6l16-16l10-6l38-38l10-6l18-18l6-4l4-5l9-6l29-29l10-6l34-34l10-6l18-18l10-6l26-26l10-6l14-14l10-6l26-26l10-6l7-10l11-8l12-12l10-6l34-34l10-6l7-8l4-6l10-7l4-2l117-1Z"/><path d="M4848,216l124,0l5,3l24,24l11,7l51,51l0,6l-52,52l-3,1l-8,0l-12-6l-13-13l-11-7l-41-41l-11-7l-25-25l-11-7l-31-31l0-5Z"/><path d="M2040,216l16,0l7,3l61,1l5,3l10,10l9,17l4,5l8,15l4,5l6,9l7,11l5,8l6,11l4,5l8,15l4,5l6,9l10,18l4,5l6,9l10,18l4,5l8,15l4,5l6,9l8,14l6,1l4-4l7-10l4-6l6-10l5-9l6-9l7-10l7-13l6-9l7-10l7-13l6-9l7-10l4-6l6-10l5-9l6-9l7-10l4-6l7-11l6-9l7-10l7-13l15-15l3-1l12,0l7,3l69,1l5,3l3,4l0,302l-5,6l-3,1l-60,0l-5-3l-3-4l-1-190l-4-10l0-2l-7,2l-2,4l-5,8l-7,11l-6,9l-7,10l-4,6l-7,11l-6,9l-6,11l-6,9l-7,10l-4,6l-6,10l-5,9l-6,9l-7,10l-4,6l-7,11l-6,9l-6,11l-6,9l-6,11l-7,7l-3,1l-60,0l-5-3l-7-8l-8-15l-4-5l-8-15l-4-5l-6-9l-10-18l-4-5l-8-15l-4-5l-6-9l-10-18l-4-5l-6-9l-7-11l-5-8l-6-11l-4-5l-6-9l-10-18l-4-5l-2-3l-4,0l-1,2l-1,205l-5,6l-3,1l-64,0l-4-4l0-308l4-4l9-3Z"/><path d="M2696,216l216,0l7,3l21,1l7,3l10,3l15,8l9,6l8,7l12,18l7,14l1,10l3,6l0,162l-3,6l-1,14l-10,19l-6,9l-7,8l-18,12l-15,7l-12,4l-268,0l-7-3l-12-2l-9-5l-9-6l-8-7l-14-14l-9-18l-2-8l-2-4l0-178l3-6l2-8l12-24l16-16l24-12l10-3l5-2l17-1Zm7,68l-7,3l-7,2l-5,4l-4,6l-2,8l-2,4l0,138l6,11l5,5l8,5l4,2l214,0l11-6l4-5l4-8l2-8l2-4l0-126l-3-6l-2-8l-5-9l-5-4l-8-4Z"/><path d="M3088,216l8,0l7,3l66,0l4-2l6,0l28,28l6,10l130,130l6,10l48,48l4,3l5,0l1-2l1-217l5-6l3-1l57-1l4-2l6,0l5,6l0,306l-5,6l-3,1l-92,0l-5-3L3249,399l-6-10l-76-76l-4-3l-5,0l-1,2l-1,217l-5,6l-3,1l-64,0l-4-4l0-309l5-6Z"/><path d="M3648,216l112,0l7,3l42,0l7-3l36,0l7,3l13,1l7,3l20,6l8,6l6,4l7,8l6,9l6,11l1,10l3,6l0,26l-5,6l-3,1l-60,0l-5-3l-3-4l-1-10l-7-9l-7-5l-198,0l-11,6l-3,4l-2,8l-2,4l0,18l7,9l9,6l6,3l213,1l7,3l12,2l9,3l19,9l20,20l5,10l2,8l2,4l1,22l3,6l0,26l-3,6l-1,18l-3,6l-2,8l-6,8l-4,6l-14,14l-19,9l-12,4l-264,0l-7-3l-20-6l-8-6l-6-4l-7-8l-6-9l-6-11l-2-8l-2-4l0-34l5-6l3-1l60,0l5,3l3,4l1,14l7,9l7,5l173,1l7,3l14,0l7-3l9-1l6-4l6-10l2-4l0-22l-6-11l-8-5l-4-2l-12-2l-4-2l-205-1l-7-3l-12-2l-9-3l-12-6l-9-6l-8-7l-7-8l-8-16l-2-8l-2-4l0-54l3-6l1-10l10-19l6-9l5-6l10-6l8-5l13-6l12-4l21-1Z"/><path d="M4000,216l32,0l7,3l18,0l7-3l40,0l7,3l10,0l7-3l40,0l7,3l122,0l7-3l60,0l5,3l3,4l0,54l-5,6l-3,1l-141,1l-5,4l0,6l2,4l0,10l-3,6l0,42l3,6l0,86l-3,6l0,14l3,6l0,54l-5,6l-3,1l-64,0l-5-3l-3-4l-1-238l-4-5l-2-1l-133-1l-5-3l-3-4l0-54l5-6Z"/><path d="M4496,216l40,0l7,3l122,0l7-3l40,0l7,3l26,0l7-3l16,0l5,3l3,4l0,54l-5,6l-3,1l-257,1l-5,4l-1,2l0,46l4,5l2,1l241,1l5,3l3,4l0,50l-5,6l-3,1l-241,1l-5,4l-1,2l0,46l4,6l6,4l253,1l5,3l3,4l0,50l-5,6l-3,1l-284,0l-7-3l-10-3l-8-5l-22-22l-9-18l-1-10l-3-6l0-242l5-6l3-1l57-1Z"/><g id="anc"></g></svg></div>
+<p style="margin-top:10px;font-size:14px">Kerangka garis dan titik jangkar dari file SVG master. Dipakai untuk menunjukkan bahwa logo dibangun sebagai vektor, bukan gambar raster.</p>
+</div></section>
 
 <section id="ruang"><div class="w rv">
 <span class="n">07</span><h2>Area aman</h2>
@@ -326,6 +391,14 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <tr><td>Signal White di Monstex Red</td><td>5,5 : 1</td><td>Lolos AA, teks dan tombol</td></tr>
 <tr><td>Monstex Red di Core Black</td><td>3,2 : 1</td><td>Hanya untuk judul besar ≥24 px dan grafis</td></tr>
 <tr><td>Monstex Red di putih</td><td>6,4 : 1</td><td>Lolos AA</td></tr></tbody></table>
+<h3 style="margin:40px 0 14px">Spesifikasi cetak</h3>
+<table class="stack"><thead><tr><th>Warna</th><th>CMYK</th><th>Pantone (perkiraan)</th><th>Catatan</th></tr></thead><tbody>
+<tr><td data-l="Warna"><b>Monstex Red</b></td><td data-l="CMYK">0 100 85 15</td><td data-l="Pantone">cek di swatch fisik</td><td data-l="Catatan">Proof cetak wajib, merah cenderung menggelap di kertas uncoated</td></tr>
+<tr><td data-l="Warna"><b>Deep Crimson</b></td><td data-l="CMYK">0 100 87 52</td><td data-l="Pantone">cek di swatch fisik</td><td data-l="Catatan">Hanya untuk bidang luas dan gradasi</td></tr>
+<tr><td data-l="Warna"><b>Core Black</b></td><td data-l="CMYK">60 40 40 100</td><td data-l="Pantone">Black 6 C</td><td data-l="Catatan">Rich black untuk bidang besar; teks kecil pakai K 100</td></tr>
+<tr><td data-l="Warna"><b>Signal White</b></td><td data-l="CMYK">0 0 0 7</td><td data-l="Pantone">—</td><td data-l="Catatan">Di kertas putih cukup tanpa tinta</td></tr>
+</tbody></table>
+<p style="margin-top:14px">Ukuran minimum cetak: logo lengkap 30 mm, simbol M 8 mm, bordir 4 cm. Angka ini perlu Anda uji dengan cetak percobaan.</p>
 <div class="grad"></div>
 <p style="margin-top:10px;font-size:14px">Gradasi merah ke hitam untuk latar hero, video, dan kampanye. Jangan untuk teks.</p>
 </div></section>
@@ -343,6 +416,12 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <tr><td data-l="Level"><b>H3</b></td><td data-l="Font">Inter Semibold</td><td data-l="Ukuran">18–22 px</td><td data-l="Leading">1,3 · 0</td></tr>
 <tr><td data-l="Level">Body</td><td data-l="Font">Inter Regular</td><td data-l="Ukuran">16–18 px</td><td data-l="Leading">1,6 · 0</td></tr>
 <tr><td data-l="Level"><small>Caption</small></td><td data-l="Font">Inter Medium</td><td data-l="Ukuran">12–14 px</td><td data-l="Leading">1,4 · +1%</td></tr></tbody></table>
+<h3 style="margin:40px 0 14px">Kombinasi yang dilarang</h3>
+<div class="g">
+<div class="c bad"><p class="tbad" style="font-family:Georgia,serif;font-style:italic">Powerful technology</p><p>Serif atau italic di luar dua font resmi.</p></div>
+<div class="c bad"><p class="tbad m" style="font-size:13px;line-height:1.5;text-align:left">Michroma untuk paragraf panjang membuat teks lelah dibaca dan terlalu lebar.</p><p>Michroma untuk teks isi.</p></div>
+<div class="c bad"><p class="tbad" style="color:var(--red);font-size:14px">Teks kecil merah di latar hitam</p><p>Merah untuk teks di bawah 24 px.</p></div>
+</div>
 <p style="margin-top:14px">Dilarang: Michroma untuk paragraf, lebih dari dua font, huruf miring pada Michroma, judul rata tengah lebih dari dua baris. Lisensi: kedua font memakai SIL Open Font License, gratis untuk komersial.</p>
 </div></section>
 
@@ -376,6 +455,7 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <div><div class="gl" style="background:repeating-linear-gradient(-38deg,#050505 0 26px,#c0001e 26px 30px)"></div><p style="margin-top:10px;font-size:14px"><b>Garis diagonal</b> · sudut −38°, sama dengan bilah simbol</p></div>
 <div><div class="gl" style="background:linear-gradient(135deg,#c0001e,#7a0010 35%,#050505 75%)"></div><p style="margin-top:10px;font-size:14px"><b>Gradasi sudut</b> · merah dari satu sudut ke hitam</p></div>
 </div>
+<p style="margin-top:18px">Aturan pattern: maksimal satu pattern per media, tidak boleh di belakang logo atau teks isi, dan sudut diagonal selalu −38°. Ikon produk memakai garis 1,8 px, sudut membulat, di dalam kotak gradasi merah (lihat bagian Produk).</p>
 <h3 style="margin:48px 0 14px">Image direction</h3>
 <div class="two"><div class="st" style="padding:0;overflow:hidden;min-height:300px;background:#000"><img src="merch.jpg" alt="Contoh foto sesuai arahan" style="width:100%;height:100%;object-fit:cover"></div>
 <div class="g">
@@ -423,7 +503,19 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <div class="pt"><h3>Koleksi merchandise</h3><p>Warna utama bahan: maroon tua yang senada dengan Deep Crimson, dipadu hitam matte. Logo putih satu warna untuk kain gelap, simbol M merah untuk permukaan hitam.</p>
 <ul class="mis"><li><span><b>Hoodie &amp; kaos</b> logo utama di dada, lebar 20–24 cm, sablon plastisol putih.</span></li><li><span><b>Topi</b> simbol M bordir putih di panel depan, tinggi 4 cm.</span></li><li><span><b>Notebook</b> simbol M emboss atau deboss tanpa tinta.</span></li><li><span><b>Tumbler</b> simbol M merah di bagian hitam, cetak UV.</span></li><li><span><b>Signage</b> plakat logam gelap, simbol merah dan wordmark etsa.</span></li></ul></div></div>
 <p class="note">Foto merchandise adalah mockup dengan logo ditempel digital; stationery dan layar ponsel adalah ilustrasi CSS.</p>
-</div></section>
+</div>
+<div class="w"><h3 style="margin:56px 0 14px">Kemasan, signage, dan feed</h3>
+<div class="g">
+<div><div class="box" style="background:radial-gradient(circle,#2a2a2e,#0b0b0b);border-radius:14px"><div class="f"><img src="lockup-d.png" alt=""></div></div><p style="margin-top:10px;font-size:14px"><b>Kemasan Monstex Devices</b> · kotak hitam matte, pola diagonal merah di bawah, logo di tengah.</p></div>
+<div><div style="border-radius:14px;overflow:hidden;aspect-ratio:3/4"><img src="signage.jpg" alt="Signage Monstex menyala di dinding gedung" style="width:100%;height:100%;object-fit:cover;display:block"></div><p style="margin-top:10px;font-size:14px"><b>Signage gedung</b> · panel lightbox hitam bingkai baja, simbol merah menyala, wordmark putih.</p></div>
+<div><div class="feed">
+<div class="post" style="background:#050505"><img src="lockup-d.png" alt="">Deploy dalam 30 detik.</div>
+<div class="post" style="background:linear-gradient(135deg,#c0001e,#3a0008)"><img src="lockup-d.png" alt="">Monstex AI. Kini rilis.</div>
+<div class="post" style="background:repeating-linear-gradient(-38deg,#050505 0 14px,#2a0006 14px 16px)"><img src="lockup-d.png" alt="">Aman 24 jam.</div>
+</div><p style="margin-top:10px;font-size:14px"><b>Feed Instagram</b> · tiga post satu keluarga: logo kiri atas, headline Michroma, latar dari graphic language.</p></div>
+</div>
+<p class="note">Kemasan dan feed adalah ilustrasi CSS; signage adalah foto mockup (cantumkan sumber/tool-nya di AI disclosure).</p></div>
+</section>
 
 <section id="dokumentasi"><div class="w rv">
 <span class="n">15</span><h2>Documentation</h2>
@@ -440,6 +532,8 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <tr><td data-l="Aspek"><b>Purpose</b></td><td data-l="Keterangan">Mempercepat penyusunan guidelines dan mockup. Logo, nama, warna, dan arah brand ditentukan oleh desainer.</td></tr>
 <tr><td data-l="Aspek"><b>Input</b></td><td data-l="Keterangan">Berkas logo Monstex, foto mockup kosong, dan referensi gaya brand teknologi.</td></tr>
 <tr><td data-l="Aspek"><b>Output</b></td><td data-l="Keterangan">Draf halaman dan mockup direvisi berulang kali; bagian yang tidak sesuai dibuang atau diganti.</td></tr>
+<tr><td data-l="Aspek"><b>Proses logo</b></td><td data-l="Keterangan">Eksplorasi bentuk dan tiga alternatif di bagian Proses perancangan digambar ulang dengan bantuan Claude sebagai dokumentasi arah desain.</td></tr>
+<tr><td data-l="Aspek"><b>Raw vs final</b></td><td data-l="Keterangan">Tempel 1–2 contoh hasil mentah AI di samping versi final, dan tulis apa yang Anda perbaiki (isi sendiri).</td></tr>
 <tr><td data-l="Aspek"><b>Rights</b></td><td data-l="Keterangan">Font berlisensi OFL. Foto mockup: cantumkan sumber dan lisensinya. Tidak memakai aset brand lain.</td></tr>
 </tbody></table>
 <p class="note">Lengkapi dengan tool dan sumber yang benar-benar Anda pakai.</p>
@@ -449,6 +543,19 @@ footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer 
 <table class="stack"><thead><tr><th>Media</th><th>Versi</th><th>Catatan</th></tr></thead><tbody id="tb"></tbody></table>
 </div></section>
 
+<section id="qc"><div class="w rv">
+<span class="n">17</span><h2>Quality control</h2>
+<p>Cek sebelum mengumpulkan. Centang di sini hanya untuk Anda sendiri.</p>
+<ul class="qc">
+<li><input type="checkbox" id="q1"><label for="q1">Logo asli buatan sendiri, bukan salinan logo resmi brand lain.</label></li>
+<li><input type="checkbox" id="q2"><label for="q2">Setiap warna punya peran: primary, secondary, accent, text.</label></li>
+<li><input type="checkbox" id="q3"><label for="q3">Hanya Michroma dan Inter di semua halaman.</label></li>
+<li><input type="checkbox" id="q4"><label for="q4">Setiap mockup punya aturan tertulis di sampingnya.</label></li>
+<li><input type="checkbox" id="q5"><label for="q5">Gambar AI sudah diedit dan ada bukti prosesnya.</label></li>
+<li><input type="checkbox" id="q6"><label for="q6">Riset, sketsa, dan teks contoh sudah diganti dengan milik Anda.</label></li>
+<li><input type="checkbox" id="q7"><label for="q7">PDF 24–30 halaman, file sumber, SVG, PNG, dan monokrom siap dikumpulkan.</label></li>
+</ul>
+</div></section>
 <footer><img data-k="lockup" src="lockup-d.png" alt=""><div>Monstex Brand Guidelines · Logo v1.0 · Desember 2026</div></footer>
 
 <script>{
@@ -468,6 +575,9 @@ R.innerHTML=[C[2],C[3],C[0],C[1]].map(c=>`<span data-w="${c[4]}" style="backgrou
 document.getElementById('tb').innerHTML=[['Website & aplikasi','Utama, latar hitam','SVG, lebar min. 120 px'],['Ikon app, favicon','Simbol M','Area aman 15% di tiap sisi'],['Dokumen & kop surat','Hitam satu warna','Kiri atas, lebar 35–45 mm'],['Merchandise, emboss','Satu warna','Tanpa gradasi'],['Video & presentasi','Gradasi brand','Logo muncul dengan sapuan kiri ke kanan']].map(r=>`<tr>${r.map((t,i)=>`<td data-l="${['Media','Versi','Catatan'][i]}">${t}</td>`).join('')}</tr>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.target.contains(R))R.querySelectorAll('span').forEach(s=>s.style.width=s.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+{const g=document.getElementById('anc');if(g){let o='';g.parentNode.querySelectorAll('path').forEach(p=>{const d=p.getAttribute('d'),t=d.match(/[MmLlHhVvZz]|-?[\d.]+/g)||[];let c='',x=0,y=0,sx=0,sy=0,pts=[],i=0;while(i<t.length){if(/[A-Za-z]/.test(t[i]))c=t[i++];const n=()=>+t[i++];if(c=='M'){x=n();y=n();sx=x;sy=y;pts.push([x,y]);c='L'}else if(c=='m'){x+=n();y+=n();sx=x;sy=y;pts.push([x,y]);c='l'}else if(c=='L'){x=n();y=n();pts.push([x,y])}else if(c=='l'){x+=n();y+=n();pts.push([x,y])}else if(c=='H'){x=n();pts.push([x,y])}else if(c=='h'){x+=n();pts.push([x,y])}else if(c=='V'){y=n();pts.push([x,y])}else if(c=='v'){y+=n();pts.push([x,y])}else if(/z/i.test(c)){x=sx;y=sy;c=''}else i++}
+let last=null;pts.forEach((q,k)=>{const a=pts[k-1],b=pts[k+1];let turn=0;if(a&&b){const u=Math.atan2(q[1]-a[1],q[0]-a[0]),v=Math.atan2(b[1]-q[1],b[0]-q[0]);turn=Math.abs(((v-u+3*Math.PI)%(2*Math.PI))-Math.PI)}if((!a||turn>.5)&&(!last||Math.hypot(q[0]-last[0],q[1]-last[1])>40)){o+=`<rect x="${q[0]-9}" y="${q[1]-9}" width="18" height="18"/>`;last=q}})});g.innerHTML=o}}
+document.querySelectorAll('.qc input').forEach(x=>{try{x.checked=localStorage.getItem('mx-'+x.id)==='1'}catch(e){}x.addEventListener('change',()=>{try{localStorage.setItem('mx-'+x.id,x.checked?'1':'0')}catch(e){}})});
 document.getElementById('cc').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;navigator.clipboard?.writeText(b.dataset.c).catch(()=>{});const t=b.textContent;b.textContent='Disalin';b.classList.add('ok');setTimeout(()=>{b.textContent=t;b.classList.remove('ok')},1200)});
 }</script>
 </body></html>
