@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monstex logo guidelines</title>
+<meta name="claude:search" content="Pedoman logo Monstex yang beranimasi: logo muncul dengan sapuan cahaya merah, tentang brand, visi misi, produk, area aman, ukuran minimum, merchandise, palet merah-hitam, tipografi, variasi latar dan larangan. Brand book gelap sinematik bergaya perusahaan teknologi dengan garis miring merah yang bergerak.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c0001e;--deep:#7a0010;--blk:#050505;--wh:#ececec;--mute:#8d8d8d;--line:#1f1f1f;--bg:#050505;--ink:#ececec;--soft:#bdbdbd;--hi:#fff;--c1:#141414;--c2:#0a0a0a;--panel:#0c0c0c;--nav:rgba(5,5,5,.8);--glow:.45;color-scheme:dark}
+html.light{--bg:#f6f5f4;--ink:#0b0b0b;--soft:#4a4a4a;--hi:#000;--mute:#6b6b6b;--line:#e2dfdc;--c1:#fff;--c2:#fbfafa;--panel:#fff;--nav:rgba(246,245,244,.85);--glow:.18;color-scheme:light}
+.mode{margin-left:auto;flex:none;position:sticky;right:0;box-shadow:-16px 0 16px var(--bg);height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:var(--c1);color:var(--ink);font:13px Inter;cursor:pointer}.mode:focus-visible{outline:2px solid var(--red)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.m{font-family:Michroma,Inter,sans-serif;font-weight:400;letter-spacing:.02em}
+h2{font-size:clamp(24px,4vw,44px);line-height:1.1;margin:0 0 16px}
+h3{margin:0 0 6px;font-size:17px}p{margin:0 0 12px;max-width:66ch;color:var(--soft)}
+.w{max-width:1240px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:9;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:22px;align-items:center;overflow-x:auto;height:58px}
+nav img{height:22px;flex:none}nav a{color:var(--mute);text-decoration:none;font-size:14px;white-space:nowrap;flex:none;transition:color .2s}nav a:hover{color:var(--hi)}
+.n{font-family:Michroma;color:var(--red);font-size:13px;display:block;margin-bottom:14px}
+
+/* HERO */
+.hero{position:relative;min-height:92vh;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.hero::before,.hero::after{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,#c0001e 0,transparent 60%);z-index:-1;opacity:var(--glow);animation:pulse 7s ease-in-out infinite alternate}
+.hero::before{top:-40vmax;left:-35vmax}.hero::after{bottom:-40vmax;right:-35vmax;animation-delay:-3.5s}
+@keyframes pulse{from{transform:scale(.9)}to{transform:scale(1.08)}}
+.streaks{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.streaks i{position:absolute;height:2px;width:30vw;background:linear-gradient(90deg,transparent,var(--red),transparent);transform:rotate(-38deg);animation:streak linear infinite;opacity:.7}
+@keyframes streak{from{translate:-60vw 60vh}to{translate:120vw -60vh}}
+.logo{position:relative;width:min(88vw,900px);overflow:hidden}
+.logo img{width:100%;display:block;clip-path:inset(0 100% 0 0);animation:wipe 1.4s cubic-bezier(.7,0,.2,1) .3s forwards}
+html.light .logo::after{display:none}.logo::after{content:"";position:absolute;inset:-20% auto -20% 0;width:18%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-25deg);animation:shine 4.5s ease-in-out 1.9s infinite;translate:-200% 0}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes shine{0%{translate:-200% 0}35%,100%{translate:700% 0}}
+.tag{text-align:center;margin-top:34px;opacity:0;animation:up .9s 1.6s forwards}
+.tag h1{font-size:clamp(14px,1.8vw,18px);letter-spacing:.3em;color:var(--ink);margin:0 0 8px}
+.tag p{margin:auto;color:#9a9a9a}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.scroll-cue{position:absolute;bottom:26px;left:50%;width:2px;height:46px;background:linear-gradient(var(--red),transparent);animation:cue 1.8s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+section{padding:clamp(64px,10vw,120px) 0;border-top:1px solid var(--line);position:relative}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.c{background:linear-gradient(160deg,var(--c1),var(--c2));border:1px solid var(--line);border-radius:14px;padding:24px;transition:transform .35s,border-color .35s,box-shadow .35s}
+.c:hover{transform:translateY(-6px);border-color:#5a0010;box-shadow:0 20px 50px -20px rgba(192,0,30,.55)}
+
+/* anatomy */
+.anat{position:relative;margin:30px 0}
+.anat img{width:100%;display:block}
+.anat b{position:absolute;top:-8px;font:12px Michroma;color:#fff;background:var(--red);padding:4px 10px;border-radius:20px;opacity:0;transform:translateY(10px);transition:.6s}
+.on .anat b{opacity:1;transform:none}.on .anat b:nth-of-type(2){transition-delay:.25s}.on .anat b:nth-of-type(3){transition-delay:.5s}
+.anat span{position:absolute;top:0;bottom:0;border:1px dashed var(--mute);border-radius:6px;opacity:0;transition:opacity .8s .3s}.on .anat span{opacity:1}
+
+/* clear space */
+.cs{display:grid;place-items:center;padding:clamp(30px,7vw,80px);background:var(--panel);border-radius:14px;border:1px solid var(--line)}
+.cs div{position:relative;width:min(100%,640px)}
+.cs img{width:100%;display:block}
+.cs div::before{content:"";position:absolute;inset:-14%;border:2px dashed var(--red);border-radius:4px;animation:breathe 3s ease-in-out infinite}
+.cs div::after{content:"x";position:absolute;top:-14%;left:-14%;width:14%;height:14%;display:grid;place-items:center;font:12px Michroma;color:var(--red);background:rgba(192,0,30,.15)}
+@keyframes breathe{50%{inset:-18%;opacity:.6}}
+
+/* sizes */
+.sizes{display:flex;flex-wrap:wrap;gap:30px;align-items:flex-end}
+.sizes figure{margin:0}.sizes img{display:block;transform-origin:left bottom;transition:transform .4s}.sizes figure:hover img{transform:scale(1.08)}
+.sizes figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* colors */
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:pointer;background:var(--c1);transition:transform .35s}
+.sw:hover{transform:translateY(-6px)}
+.sw div:first-child{height:160px;position:relative;overflow:hidden}
+.sw div:first-child::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.25) 50%,transparent 60%);translate:-100% 0;transition:translate .8s}
+.sw:hover div:first-child::after{translate:100% 0}
+.sw div:last-child{padding:16px;font-size:14px;color:var(--mute)}.sw b{display:block;color:var(--hi);font-size:16px;margin-bottom:4px}
+.sw.cp div:last-child::after{content:"HEX disalin";color:var(--red);display:block}
+.ratio{display:flex;height:20px;border-radius:10px;overflow:hidden;margin-top:24px}
+.ratio span{width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.grad{height:120px;border-radius:14px;margin-top:18px;background:linear-gradient(120deg,var(--red),var(--deep) 30%,var(--blk) 60%,var(--deep) 85%,var(--red));background-size:300% 100%;animation:flow 10s ease-in-out infinite alternate}
+@keyframes flow{to{background-position:100% 0}}
+
+/* type */
+.type .big{font-family:Michroma;font-size:clamp(44px,9vw,110px);line-height:1;margin:0 0 10px;background:linear-gradient(90deg,var(--hi) 40%,var(--red) 50%,var(--hi) 60%);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 5s linear infinite alternate}
+
+/* backgrounds */
+.st{border-radius:14px;display:grid;place-items:center;padding:40px 24px;min-height:190px}
+.st img{width:min(100%,320px)}
+.inv{filter:invert(1) hue-rotate(180deg)}
+.mono{filter:brightness(0) invert(1)}
+.monob{filter:brightness(0)}
+
+/* don'ts */
+.bad{position:relative}
+.bad .st{min-height:150px;overflow:hidden}
+.bad .st img{width:min(100%,240px)}
+.bad::after{content:"";position:absolute;top:16px;right:16px;width:30px;height:30px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 6l8 8M14 6l-8 8' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E") center/18px no-repeat}
+.wob{animation:wob 2.4s ease-in-out infinite}@keyframes wob{50%{transform:rotate(-14deg)}}
+.str{animation:str 2.4s ease-in-out infinite}@keyframes str{50%{transform:scaleX(1.45)}}
+.hue{animation:hue 4s linear infinite}@keyframes hue{to{filter:hue-rotate(360deg)}}
+.glow{animation:glow 1.6s ease-in-out infinite alternate}@keyframes glow{to{filter:drop-shadow(0 0 14px #ff2a4a) drop-shadow(5px 5px 0 #555)}}
+
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:400;font-size:14px}
+tr{transition:background .3s}tbody tr:hover{background:rgba(192,0,30,.08)}
+footer{padding:60px 0;text-align:center;color:var(--mute);font-size:14px}footer img{width:150px;opacity:.8;margin-bottom:12px}
+
+.lead{font-size:clamp(20px,2.6vw,28px);line-height:1.4;color:var(--hi);max-width:30ch;font-family:Michroma;margin:0 0 24px}
+.two{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+.visi{border-left:4px solid var(--red);padding:8px 0 8px 24px;font-size:clamp(20px,2.4vw,26px);line-height:1.45;color:var(--hi);margin:0 0 30px}
+.mis{list-style:none;padding:0;margin:0;counter-reset:m}
+.mis li{counter-increment:m;display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.mis li::before{content:counter(m,decimal-leading-zero);font:14px Michroma;color:var(--red);flex:none;padding-top:3px}
+.mis b{color:var(--hi)}
+.why .c b{font:28px Michroma;color:var(--red);display:block;margin-bottom:10px}
+.prod .c{position:relative;overflow:hidden}
+.prod .ic{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--deep));display:grid;place-items:center;margin-bottom:18px;transition:transform .4s}
+.prod .c:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.prod .ic svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8}
+.prod small{display:inline-block;margin-top:6px;font-size:12px;color:var(--red);border:1px solid var(--red);border-radius:20px;padding:2px 10px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+
+.mx .cap{font-size:13px;color:var(--mute);text-align:center;margin:14px auto 0}
+.scene{margin:40px 0;height:clamp(420px,60vw,640px);overflow:hidden;position:relative;background:radial-gradient(120% 90% at 80% 100%,#c0001e,#5a0010 45%,#0b0b0b 80%)}
+.scene .cap{position:absolute;bottom:14px;left:0;right:0;color:#ddd}
+.desk{position:absolute;left:50%;top:50%;width:1100px;height:700px;transform:translate(-50%,-50%) scale(var(--sc,1)) rotate(-28deg)}
+@media(max-width:1000px){.desk{--sc:.75}}@media(max-width:700px){.desk{--sc:.5}}
+.desk>*{position:absolute;box-shadow:-30px 40px 50px rgba(0,0,0,.55);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.on .desk>*{animation:drop 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes drop{from{transform:translate(60px,-80px);opacity:0}}
+.desk>*:hover{transform:translate(-6px,-10px)}
+.env{width:520px;height:270px;border-radius:6px;background:linear-gradient(120deg,#2a2a2e,#151517 55%,#8a0018)}
+.e1{left:420px;top:140px;z-index:3;animation-delay:.2s!important}
+.e1 .flap{position:absolute;left:0;top:0;width:100%;height:90px;background:linear-gradient(90deg,#1b1b1e,#2a2a2e);border-radius:6px 6px 40px 40px;box-shadow:0 8px 14px rgba(0,0,0,.4)}
+.e1 .el{position:absolute;width:230px;left:24px;top:28px}
+.addr{position:absolute;right:24px;bottom:22px;color:#ddd;font-size:11px;line-height:1.6;text-align:right}
+.e2{left:200px;top:280px;z-index:2;background:linear-gradient(120deg,#e46a7f,#2a2a2e 45%,#151517)}
+.e2 .em{position:absolute;width:90px;left:150px;top:70px}.e2 .el2{position:absolute;width:250px;left:150px;top:150px}
+.lh{left:560px;top:-180px;width:440px;height:600px;background:#f7f5f3;z-index:1;border-radius:2px;overflow:hidden}
+.lh .ll{width:180px;margin:36px}.lh span{position:absolute;right:30px;bottom:24px;font-size:11px;color:#777}
+.lh .wm,.bc .wm2{position:absolute;right:-60px;top:160px;width:340px;height:340px;background:url(mark-l.png) center/contain no-repeat;opacity:.12}
+.bc{width:280px;height:160px;border-radius:6px;padding:20px;z-index:4;overflow:hidden}
+.bc b{display:block;font:12px Michroma;margin-top:56px}.bc i{font-size:11px;font-style:normal;opacity:.7}
+.w1{left:180px;top:20px;background:#fff;color:#111}.w1 img{width:120px}.w1 .wm2{right:-40px;top:20px;width:180px;height:180px}
+.k1{left:40px;top:470px;color:#eee;background:linear-gradient(135deg,#0d0d0f 50%,#c0001e);animation-delay:.4s!important}
+.k1 .bm{width:46px;position:absolute;right:22px;top:20px}.k1 .bl{width:110px;position:absolute;right:20px;bottom:18px}.k1 b{margin-top:70px}
+.pen{width:340px;height:22px;border-radius:12px;left:620px;top:520px;background:linear-gradient(#fff,#cfcfcf);z-index:5}
+.pen::before{content:"";position:absolute;left:-26px;top:4px;border:7px solid transparent;border-right:26px solid #c9a24a}
+.phones{display:flex;gap:clamp(12px,3vw,40px);justify-content:center;align-items:flex-start;padding:30px 10px;border-radius:14px;background:linear-gradient(120deg,#c0001e,#1a0a0d 55%,#0b0b0b)}
+.ph{flex:0 1 250px;aspect-ratio:9/19;background:#fff;border-radius:34px;padding:8px;box-shadow:0 30px 60px rgba(0,0,0,.5);transition:transform .5s}
+.ph:hover{transform:translateY(-12px) rotate(-1deg)}
+.ph.mid{margin-top:50px}.ph:last-child{margin-top:100px}
+@media(max-width:700px){.ph:not(.mid){display:none}.ph.mid{margin:0}}
+.scr{height:100%;border-radius:27px;overflow:hidden;position:relative;color:#fff;padding:16px 14px;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;border-top:2px solid rgba(255,255,255,.7);padding-top:10px}.bar img{width:80px}.bar span{font-size:14px}
+.msg{margin-top:auto;border:1px solid rgba(255,255,255,.7);border-radius:20px;padding:8px 14px;font-size:11px;position:relative;z-index:2}
+.scr h4{font:300 clamp(20px,2.4vw,28px)/1.1 Inter;margin:auto 0 14px;position:relative;z-index:2}
+.s1{background:radial-gradient(60% 40% at 60% 40%,#ff3348,transparent),linear-gradient(#e0001e,#3a0008)}
+.ppl{position:absolute;inset:18% -10% 0 20%;background:radial-gradient(40% 30% at 50% 30%,#1a0004 60%,transparent 62%),radial-gradient(70% 50% at 50% 100%,#1a0004 60%,transparent 62%);opacity:.7}
+.s2{background:linear-gradient(#0d0d0f 45%,#c0001e)}.s2 .big{width:55%;margin:60px auto 26px;filter:brightness(0) invert(1)}
+.s2 h5{font:600 15px/1.3 Inter;margin:0 0 8px}.s2 p{font-size:10px;color:#ddd;margin:0 0 14px}
+.s3{background:linear-gradient(160deg,#3a0008,#c0001e 70%,#ff4d5e)}
+.s3 .grid{position:absolute;inset:0;background:repeating-linear-gradient(-35deg,transparent 0 22px,rgba(0,0,0,.25) 22px 24px);animation:gm 6s linear infinite}
+@keyframes gm{to{background-position:0 120px}}
+.app{display:grid;gap:18px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.ap{position:relative;border-radius:14px;overflow:hidden;min-height:340px;padding:20px 20px 10px;display:flex;flex-direction:column;justify-content:flex-end}
+.hood{background:radial-gradient(circle at 50% 45%,#fff 20%,#f1a8b3 70%,#e46a7f)}.hood svg{position:absolute;inset:6% 10% 12%;width:80%;height:82%;filter:drop-shadow(0 20px 20px rgba(0,0,0,.3))}
+.hood img{position:absolute;left:50%;transform:translateX(-50%)}.hood .cap{color:#444;position:relative}
+.capx{background:linear-gradient(120deg,#e0001e,#3a0008 60%,#0b0b0b)}
+.fab{flex:1;border-radius:12px;display:grid;place-items:center;background:repeating-linear-gradient(45deg,#1b2030 0 2px,#22283a 2px 4px);box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
+.patch{width:62%;aspect-ratio:1.4;background:#121212;border-radius:6px;display:grid;place-items:center;outline:2px dashed #3a3a3a;outline-offset:-8px;box-shadow:0 8px 16px rgba(0,0,0,.5);transform:rotate(-4deg)}
+.patch img{width:60%}
+.tee{background:linear-gradient(160deg,#2a2a2e,#0b0b0b)}.fab.red{background:repeating-linear-gradient(0deg,#b00019 0 2px,#c0001e 2px 4px)}
+.capx .cap,.tee .cap{color:#ddd}
+.photo{display:grid;gap:32px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center}
+.pf{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.pf img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08) translate(-1%,-1%)}}
+.hs{position:absolute;transform:translate(-50%,-50%);opacity:0}.on .hs{animation:up .7s forwards}
+.hs i{display:block;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 14px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.hs em{position:absolute;left:24px;top:-6px;white-space:nowrap;font:12px Inter;font-style:normal;background:rgba(0,0,0,.75);color:#fff;padding:4px 10px;border-radius:20px;opacity:0;transition:.3s;pointer-events:none}
+.hs:hover em,.hs:focus-within em{opacity:1}.hs:nth-child(3) em,.hs:nth-child(6) em{left:auto;right:24px}
+.pt h3{font:24px Michroma;margin-bottom:12px}
+
+
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.logo img{clip-path:none}.tag,.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<nav><div class="w"><img data-k="mark" src="mark-d.png" alt="Monstex"><a href="#tentang">Tentang</a><a href="#visi">Visi misi</a><a href="#produk">Produk</a><a href="#anatomi">Anatomi</a><a href="#ruang">Area aman</a><a href="#ukuran">Ukuran</a><a href="#warna">Warna</a><a href="#tipo">Tipografi</a><a href="#latar">Latar</a><a href="#larangan">Larangan</a><a href="#merch">Penerapan</a><a href="#ringkas">Ringkasan</a><button class="mode" id="mode" type="button">Light mode</button></div></nav>
+
+<header class="hero">
+<div class="streaks" id="streaks"></div>
+<div>
+<div class="logo"><img data-k="lockup" src="lockup-d.png" alt="Logo Monstex"></div>
+<div class="tag"><h1>LOGO GUIDELINES</h1><p>Versi 1.0 · Desember 2026</p></div>
+</div>
+<div class="scroll-cue"></div>
+</header>
+
+
+<section id="tentang"><div class="w rv">
+<span class="n">A</span><h2>Tentang Monstex</h2>
+<div class="two">
+<div><p class="lead">Teknologi bertenaga monster, dibangun untuk bergerak lebih cepat.</p>
+<p>Nama <b style="color:var(--hi)">Monstex</b> berasal dari gabungan <i>monster</i> dan <i>tech</i>, ditambah X sebagai simbol hal yang belum diketahui: masa depan yang ingin kami bangun. Monster di sini bukan menakutkan, melainkan kekuatan besar, ketahanan, dan skala: platform yang sanggup menanggung beban jutaan pengguna tanpa goyah.</p>
+<p>Monstex hadir sebagai perusahaan teknologi yang menyatukan infrastruktur cloud, kecerdasan buatan, dan keamanan siber dalam satu ekosistem, untuk bisnis yang ingin tumbuh cepat tanpa mengorbankan keandalan.</p></div>
+<div class="g why">
+<div class="c"><b>Merah</b><p>Energi, keberanian, dan urgensi. Merah membuat Monstex langsung dikenali di antara brand teknologi yang didominasi biru.</p></div>
+<div class="c"><b>Hitam</b><p>Kekuatan, ketegasan, dan kesan premium. Panggung yang membuat merah menyala.</p></div>
+<div class="c"><b>Sudut tajam</b><p>Bilah miring pada simbol M dan X melambangkan kecepatan, presisi, dan arah yang selalu naik.</p></div>
+<div class="c"><b>Huruf lebar</b><p>Wordmark geometris yang lebar terasa stabil dan modern, mudah dibaca dari layar ponsel hingga papan reklame.</p></div>
+</div></div>
+<p class="note">Teks di bagian ini adalah contoh narasi; sesuaikan dengan cerita resmi perusahaan.</p>
+</div></section>
+
+<section id="visi"><div class="w rv">
+<span class="n">B</span><h2>Visi &amp; misi</h2>
+<div class="two">
+<div><span class="n">Visi</span><p class="visi">Menjadi kekuatan teknologi terdepan di Asia Tenggara yang membuat setiap bisnis, besar maupun kecil, mampu bergerak secepat ide mereka.</p></div>
+<div><span class="n">Misi</span><ul class="mis">
+<li><span><b>Membangun infrastruktur andal</b> yang aman, cepat, dan siap tumbuh bersama pelanggan.</span></li>
+<li><span><b>Menghadirkan AI yang berguna</b>, bukan sekadar tren, untuk memecahkan masalah nyata.</span></li>
+<li><span><b>Melindungi data</b> pelanggan dengan standar keamanan kelas dunia.</span></li>
+<li><span><b>Mengembangkan talenta lokal</b> melalui pendidikan dan kesempatan kerja.</span></li>
+<li><span><b>Berinovasi secara bertanggung jawab</b> dengan memperhatikan dampak sosial dan lingkungan.</span></li>
+</ul></div></div>
+<p class="note">Contoh visi dan misi; ganti dengan pernyataan resmi perusahaan.</p>
+</div></section>
+
+<section id="produk" class="prod"><div class="w rv">
+<span class="n">C</span><h2>Produk &amp; layanan</h2>
+<p>Setiap produk memakai simbol M sebagai ikon induk dan nama berawalan "Monstex". Ikon produk selalu memakai gradasi Monstex Red ke Deep Crimson.</p>
+<div class="g">
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A7 7 0 0 1 20 10a4 4 0 0 1-1 8z"/></svg></div><h3>Monstex Cloud</h3><p>Server, penyimpanan, dan jaringan yang bisa diskalakan dalam hitungan detik.</p><small>Infrastruktur</small></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/></svg></div><h3>Monstex AI</h3><p>Platform kecerdasan buatan untuk otomasi, analisis, dan asisten bisnis.</p><small>Kecerdasan buatan</small></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Monstex Shield</h3><p>Keamanan siber: pemantauan ancaman 24 jam dan perlindungan data.</p><small>Keamanan</small></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Monstex Pay</h3><p>Dompet digital dan gerbang pembayaran untuk bisnis online.</p><small>Fintech</small></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg></div><h3>Monstex Insight</h3><p>Dasbor analitik real-time untuk keputusan berbasis data.</p><small>Data</small></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Monstex Devices</h3><p>Laptop, perangkat IoT, dan aksesori dengan desain khas Monstex.</p><small>Perangkat keras</small></div>
+</div>
+<p class="note">Daftar produk ini contoh; sesuaikan dengan produk yang benar-benar dimiliki Monstex.</p>
+</div></section>
+
+<section id="anatomi"><div class="w rv">
+<span class="n">01</span><h2>Anatomi logo</h2>
+<p>Tiga elemen, satu kesatuan. Susunan horizontal ini tidak boleh dipisah atau diatur ulang, kecuali simbol M yang boleh berdiri sendiri.</p>
+<div class="anat"><img data-k="lockup" src="lockup-d.png" alt="">
+<span style="left:0;width:34%"></span><span style="left:37%;width:63%"></span>
+<b style="left:8%">Simbol M</b><b style="left:52%">Wordmark</b><b style="right:0">Aksen X</b></div>
+<div class="g">
+<div class="c"><h3>Simbol M</h3><p>Dua bilah miring yang naik seperti grafik pertumbuhan: gerak maju dan lompatan teknologi. Dipakai sendiri sebagai ikon aplikasi, favicon, dan avatar.</p></div>
+<div class="c"><h3>Wordmark</h3><p>MONSTEX dalam huruf kapital geometris lebar. Putih di latar gelap, hitam di latar terang. Tidak boleh diketik ulang dengan font lain.</p></div>
+<div class="c"><h3>Aksen X</h3><p>X merah yang menembus garis dasar: titik energi dalam logo. Selalu Monstex Red, kecuali pada versi satu warna.</p></div>
+</div></div></section>
+
+<section id="ruang"><div class="w rv">
+<span class="n">02</span><h2>Area aman</h2>
+<p>Beri logo ruang untuk bernapas. Sisakan minimal <b style="color:var(--hi)">1x</b> di setiap sisi, dengan x = tinggi huruf "O" pada wordmark. Tidak boleh ada teks, gambar, atau tepi media di dalam garis merah.</p>
+<div class="cs"><div><img data-k="lockup" src="lockup-d.png" alt="Logo dengan area aman"></div></div>
+</div></section>
+
+<section id="ukuran"><div class="w rv">
+<span class="n">03</span><h2>Ukuran minimum</h2>
+<p>Di bawah ukuran ini bilah simbol dan huruf X mulai kabur. Untuk ruang sempit, pakai simbol M saja.</p>
+<div class="sizes">
+<figure><img data-k="lockup" src="lockup-d.png" alt="" style="width:240px"><figcaption>Logo lengkap · 120 px / 30 mm</figcaption></figure>
+<figure><img data-k="lockup" src="lockup-d.png" alt="" style="width:120px"><figcaption>Batas minimum</figcaption></figure>
+<figure><img data-k="mark" src="mark-d.png" alt="" style="width:48px"><figcaption>Simbol M · 24 px / 8 mm</figcaption></figure>
+<figure><img data-k="mark" src="mark-d.png" alt="" style="width:20px"><figcaption>Favicon · 16 px</figcaption></figure>
+</div></div></section>
+
+<section id="warna"><div class="w rv">
+<span class="n">04</span><h2>Palet warna</h2>
+<p>Hitam memberi panggung, merah memberi tenaga. Klik warna untuk menyalin kode HEX-nya.</p>
+<div class="g" id="sw"></div>
+<div class="ratio" id="ratio"></div>
+<p style="margin-top:10px;font-size:14px">Proporsi pemakaian yang disarankan: hitam 60%, putih 25%, merah 10%, crimson 5%.</p>
+<div class="grad"></div>
+<p style="margin-top:10px;font-size:14px">Gradasi merah ke hitam untuk latar hero, video, dan kampanye. Jangan untuk teks.</p>
+</div></section>
+
+<section id="tipo"><div class="w rv type">
+<span class="n">05</span><h2>Tipografi pendamping</h2>
+<p class="big">Aa Michroma</p>
+<p>Untuk judul dan angka besar. Geometris lebar, senada dengan wordmark. Pakai kapital atau title case, jarak huruf sedikit dilebarkan.</p>
+<p style="font-size:clamp(36px,6vw,64px);font-weight:600;color:var(--hi);margin:40px 0 10px;line-height:1">Aa Inter</p>
+<p>Untuk teks isi, antarmuka produk, dan dokumen. Regular 400 untuk paragraf, Semibold 600 untuk subjudul.</p>
+</div></section>
+
+<section id="latar"><div class="w rv">
+<span class="n">06</span><h2>Logo di berbagai latar</h2>
+<div class="g">
+<div class="c"><div class="st" style="background:#050505;border:1px solid var(--line)"><img src="lockup-d.png" alt=""></div><h3 style="margin-top:16px">Utama · hitam</h3><p>Versi yang paling diutamakan.</p></div>
+<div class="c"><div class="st" style="background:radial-gradient(circle at 0 0,#c0001e,#050505 55%)"><img src="lockup-d.png" alt=""></div><h3 style="margin-top:16px">Gradasi brand</h3><p>Untuk hero, video, dan kampanye.</p></div>
+<div class="c"><div class="st" style="background:#c0001e"><img class="mono" src="lockup-d.png" alt="" style="mix-blend-mode:screen"></div><h3 style="margin-top:16px">Putih satu warna</h3><p>Di atas Monstex Red atau foto gelap.</p></div>
+<div class="c"><div class="st" style="background:#fafafa"><img class="monob" src="lockup-d.png" alt="" style="mix-blend-mode:multiply"></div><h3 style="margin-top:16px">Hitam satu warna</h3><p>Untuk dokumen terang, emboss, cetak hemat.</p></div>
+</div>
+<p style="font-size:13px;margin-top:14px">Versi satu warna di sini disimulasikan dari gambar logo. Gunakan berkas vektor resmi untuk produksi.</p>
+</div></section>
+
+<section id="larangan"><div class="w rv">
+<span class="n">07</span><h2>Yang tidak boleh dilakukan</h2>
+<div class="g">
+<div class="c bad"><div class="st" style="background:#0c0c0c"><img class="str" src="lockup-d.png" alt=""></div><p style="margin-top:14px">Meregangkan atau memampatkan logo.</p></div>
+<div class="c bad"><div class="st" style="background:#0c0c0c"><img class="hue" src="lockup-d.png" alt=""></div><p style="margin-top:14px">Mengganti warna di luar palet resmi.</p></div>
+<div class="c bad"><div class="st" style="background:#0c0c0c"><img class="wob" src="lockup-d.png" alt=""></div><p style="margin-top:14px">Memutar atau memiringkan logo.</p></div>
+<div class="c bad"><div class="st" style="background:#0c0c0c"><img class="glow" src="lockup-d.png" alt=""></div><p style="margin-top:14px">Menambah glow, bayangan, atau efek 3D.</p></div>
+<div class="c bad"><div class="st" style="background:#c0001e"><img src="lockup-d.png" alt="" style="mix-blend-mode:lighten"></div><p style="margin-top:14px">Menaruh logo berwarna di atas merah sehingga simbol dan X hilang.</p></div>
+<div class="c bad"><div class="st" style="background:repeating-linear-gradient(45deg,#555 0 14px,#bbb 14px 28px)"><img src="lockup-d.png" alt="" style="mix-blend-mode:lighten"></div><p style="margin-top:14px">Menaruh logo di atas latar ramai atau kontras rendah.</p></div>
+</div></div></section>
+
+
+<section id="merch" class="mx"><div class="w rv">
+<span class="n">09</span><h2>Penerapan brand</h2>
+<p>Stationery, media sosial, dan apparel. Bahan hitam matte dengan gradasi Monstex Red adalah kombinasi utama.</p></div>
+
+<div class="scene rv">
+ <div class="desk">
+  <div class="env e1"><div class="flap"></div><img src="lockup-d.png" alt="" class="el"><span class="addr">For any enquiry, reach out<br>hello@monstex.example<br>www.monstex.example</span></div>
+  <div class="env e2"><img src="mark-d.png" alt="" class="em"><img src="lockup-d.png" alt="" class="el2"></div>
+  <div class="lh"><img src="lockup-l.png" alt="" class="ll"><div class="wm"></div><span>www.monstex.example</span></div>
+  <div class="bc w1"><img src="lockup-l.png" alt=""><b>Nama Lengkap</b><i>Jabatan</i><div class="wm2"></div></div>
+  <div class="bc k1"><img src="mark-d.png" alt="" class="bm"><b>NAMA LENGKAP</b><i>Founder</i><img src="lockup-d.png" alt="" class="bl"></div>
+  <div class="pen"></div>
+ </div>
+ <p class="cap">Stationery: amplop, kop surat, dan kartu nama</p>
+</div>
+
+<div class="w">
+<div class="phones rv">
+ <div class="ph"><div class="scr s1"><div class="bar"><img src="lockup-d.png" alt=""><span>✕</span></div><h4>Innovating<br>what's next.</h4><div class="msg">Kirim pesan</div></div></div>
+ <div class="ph mid"><div class="scr s2"><div class="bar"><img src="lockup-d.png" alt=""><span>✕</span></div><img src="mark-d.png" alt="" class="big"><h5>Powerful technology.<br>Limitless scale.</h5><p>Monstex membangun infrastruktur, AI, dan keamanan untuk bisnis yang ingin bergerak lebih cepat.</p><div class="msg">Kirim pesan</div></div></div>
+ <div class="ph"><div class="scr s3"><div class="bar"><img src="lockup-d.png" alt=""><span>✕</span></div><div class="grid"></div><h4>Beyond ideas.<br>Beyond limits.</h4><div class="msg">Kirim pesan</div></div></div>
+</div>
+<p class="cap">Instagram story: foto berona merah, logo kecil di kiri atas, headline Michroma</p>
+
+<div class="photo rv"><div class="pf"><img src="merch.jpg" alt="Hoodie, plakat, tumbler, notebook, dan topi berlogo Monstex di ruang bergaya industrial"><span class="hs" style="left:31%;top:52%;animation-delay:0.0s"><i></i><em>Hoodie · sablon putih</em></span><span class="hs" style="left:82%;top:46%;animation-delay:0.3s"><i></i><em>Plakat dinding · simbol merah</em></span><span class="hs" style="left:57%;top:74%;animation-delay:0.6s"><i></i><em>Tumbler · simbol M</em></span><span class="hs" style="left:69%;top:71%;animation-delay:0.8999999999999999s"><i></i><em>Notebook · emboss</em></span><span class="hs" style="left:88%;top:77%;animation-delay:1.2s"><i></i><em>Topi · bordir putih</em></span></div>
+<div class="pt"><h3>Koleksi merchandise</h3><p>Warna utama bahan: maroon tua yang senada dengan Deep Crimson, dipadu hitam matte. Logo putih satu warna untuk kain gelap, simbol M merah untuk permukaan hitam.</p>
+<ul class="mis"><li><span><b>Hoodie &amp; kaos</b> logo utama di dada, lebar 20–24 cm, sablon plastisol putih.</span></li><li><span><b>Topi</b> simbol M bordir putih di panel depan, tinggi 4 cm.</span></li><li><span><b>Notebook</b> simbol M emboss atau deboss tanpa tinta.</span></li><li><span><b>Tumbler</b> simbol M merah di bagian hitam, cetak UV.</span></li><li><span><b>Signage</b> plakat logam gelap, simbol merah dan wordmark etsa.</span></li></ul></div></div>
+<p class="note">Foto merchandise adalah mockup dengan logo ditempel digital; stationery dan layar ponsel adalah ilustrasi CSS.</p>
+</div></section>
+
+<section id="ringkas"><div class="w rv">
+<span class="n">10</span><h2>Ringkasan penggunaan</h2>
+<table class="stack"><thead><tr><th>Media</th><th>Versi</th><th>Catatan</th></tr></thead><tbody id="tb"></tbody></table>
+</div></section>
+
+<footer><img data-k="lockup" src="lockup-d.png" alt=""><div>Monstex Brand Guidelines · Logo v1.0 · Desember 2026</div></footer>
+
+<script>{
+const H=document.documentElement,B=document.getElementById('mode');
+const setM=l=>{H.classList.toggle('light',l);B.textContent=l?'Dark mode':'Light mode';document.querySelectorAll('img[data-k]').forEach(i=>i.src=i.dataset.k+(l?'-l.png':'-d.png'))};
+let st=null;try{st=localStorage.getItem('mx-mode')}catch(e){}
+setM(st?st==='light':H.dataset.theme==='light'||(!H.dataset.theme&&matchMedia('(prefers-color-scheme: light)').matches));
+B.addEventListener('click',()=>{const l=!H.classList.contains('light');setM(l);try{localStorage.setItem('mx-mode',l?'light':'dark')}catch(e){}});
+const S=document.getElementById('streaks');
+S.innerHTML=Array.from({length:9},(_,i)=>`<i style="top:${10+i*9}%;left:${(i*23)%60}%;animation-duration:${5+i%4*1.7}s;animation-delay:-${i*1.3}s;width:${18+i%3*12}vw"></i>`).join('');
+const C=[['Monstex Red','#C0001E','192 0 30','CMYK 0 100 85 15',10],['Deep Crimson','#7A0010','122 0 16','Bayangan, gradasi',5],['Core Black','#050505','5 5 5','CMYK 0 0 0 100',60],['Signal White','#ECECEC','236 236 236','Wordmark, teks',25]];
+const sw=document.getElementById('sw');
+sw.innerHTML=C.map(c=>`<div class="sw" data-h="${c[1]}"><div style="background:${c[1]}"></div><div><b>${c[0]}</b>HEX ${c[1]} · RGB ${c[2]}<br>${c[3]}</div></div>`).join('');
+sw.addEventListener('click',e=>{const s=e.target.closest('.sw');if(!s)return;navigator.clipboard?.writeText(s.dataset.h).catch(()=>{});s.classList.add('cp');setTimeout(()=>s.classList.remove('cp'),1400)});
+const R=document.getElementById('ratio');
+R.innerHTML=[C[2],C[3],C[0],C[1]].map(c=>`<span data-w="${c[4]}" style="background:${c[1]}"></span>`).join('');
+document.getElementById('tb').innerHTML=[['Website & aplikasi','Utama, latar hitam','SVG, lebar min. 120 px'],['Ikon app, favicon','Simbol M','Area aman 15% di tiap sisi'],['Dokumen & kop surat','Hitam satu warna','Kiri atas, lebar 35–45 mm'],['Merchandise, emboss','Satu warna','Tanpa gradasi'],['Video & presentasi','Gradasi brand','Logo muncul dengan sapuan kiri ke kanan']].map(r=>`<tr>${r.map((t,i)=>`<td data-l="${['Media','Versi','Catatan'][i]}">${t}</td>`).join('')}</tr>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.target.contains(R))R.querySelectorAll('span').forEach(s=>s.style.width=s.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}</script>
+</body></html>
